@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recruit Assistant</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#EEF1F5;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#1B1F24;font-size:14px}
+  a{color:#1A5FD0}
+  .panel{max-width:880px;margin:16px auto;background:#fff;border:1px solid #DDE2E8;border-radius:12px;display:flex;flex-direction:column;min-height:calc(100vh - 32px);overflow:hidden}
+  .head{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #E6E9EE;flex-wrap:wrap}
+  .logo{width:40px;height:40px;border-radius:10px;background:#1A5FD0;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .title h1{margin:0;font-size:16px;font-weight:600}.title p{margin:2px 0 0;font-size:12px;color:#5B6470}
+  .head-right{margin-left:auto}
+  .btn{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #C7CED8;background:#fff;color:#1B1F24;font:inherit;font-weight:500;display:inline-flex;align-items:center;text-decoration:none}
+  .note{padding:10px 20px;font-size:12px;color:#5B6470;background:#FAFBFC;border-bottom:1px solid #E6E9EE}
+  #agent{flex:1;min-height:560px;display:flex}
+  #agent > *{flex:1}
+  @media (max-width:600px){.panel{margin:0;border-radius:0;min-height:100vh}}
+</style>
+</head>
+<body>
+<main class="panel" aria-label="Recruit Assistant">
+  <header class="head">
+    <div class="logo" aria-hidden="true">RA</div>
+    <div class="title">
+      <h1>Recruit Assistant</h1>
+      <p>Ask about candidates, jobs and hiring progress</p>
+    </div>
+  </header>
+  <div class="note">Read-only. Ask about candidates, job openings, hiring stages and small reports (one job, one recruiter or one month). Phone numbers and emails are masked in lists. Make changes in Zoho Recruit itself.</div>
+
+  <div id="agent">
+    <script src="https://ziaagents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js"></script>
+    <agents-chatkit ziaAgents='{
+        id:"sgODoEEZbdonWxuG0CODIF2W2aISbuAAViT10N3Z-MHC_dybZaQvIUYpA--fDWav9ojQFETLuuo8"
+    }'></agents-chatkit>
+  </div>
+</main>
+</body>
+</html>
