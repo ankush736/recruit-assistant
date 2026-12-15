@@ -1,4 +1,4 @@
 {
   "functions": { "targets": ["recruit_counts"], "ignore": [], "source": "functions" },
-  "client": { "source": "client" }
+  "client": { "source": "." }
 }
